@@ -4,7 +4,7 @@
 #
 # Bug: off-by-one on total_requests (adds 1 extra to whatever the real
 # count is), so it will never match the true line count in access.log.
-
+# Handshake
 import json
 import re
 from collections import Counter
